@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+models/
+data/*.mp4
+out/
+out_*/
+*.tmp
+baseline_original.json

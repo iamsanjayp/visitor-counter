@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "pid": null,
+  "frames_processed": 1502,
+  "frames_read": 1502,
+  "video_time_s": 60.0,
+  "wall_s": 78.59,
+  "fps": 19.49,
+  "latency_ms_p50": 242.8,
+  "latency_ms_curr": 210.5,
+  "active_tracks": 2,
+  "unique_visitors": 3,
+  "updated_at": 1795946000.0
+}
